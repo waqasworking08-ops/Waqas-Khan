@@ -1,2 +1,3 @@
 # Waqas-Khan
-this is my first repositry
+this is my first repository
+I learning GitHub 
