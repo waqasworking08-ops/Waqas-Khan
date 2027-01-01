@@ -1,0 +1,1603 @@
+:root {
+  --black: #111111;
+  --dark: #1c1c1c;
+  --white: #ffffff;
+  --light-bg: #f6f6f6;
+  --orange: #ff6b00;
+  --orange-hover: #e55e00;
+  --text: #333333;
+  --muted: #666666;
+  --border: #e5e5e5;
+  --radius: 12px;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --transition: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+.container {
+  width: 92%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background: var(--orange);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--orange-hover);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  border: 2px solid var(--white);
+}
+
+.btn-outline:hover {
+  background: var(--white);
+  color: var(--black);
+}
+
+.btn-dark {
+  background: var(--black);
+  color: var(--white);
+}
+
+.btn-dark:hover {
+  background: #333333;
+}
+
+.btn-whatsapp {
+  background: #25d366;
+  color: var(--white);
+  margin-top: 18px;
+}
+
+.btn-whatsapp:hover {
+  background: #1ebe5b;
+  transform: translateY(-2px);
+}
+
+.btn-block {
+  width: 100%;
+}
+
+/* Header */
+.header {
+  background: var(--black);
+  color: var(--white);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 0;
+  gap: 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--white);
+}
+
+.logo-icon {
+  background: var(--orange);
+  color: var(--white);
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.brand-main {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--orange);
+}
+
+.brand-sub {
+  font-size: 0.78rem;
+  color: var(--white);
+  letter-spacing: 0.3px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 22px;
+}
+
+.nav-link {
+  color: var(--white);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--orange);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-box {
+  display: flex;
+  background: var(--dark);
+  border: 1px solid #333333;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.search-box input {
+  background: transparent;
+  border: none;
+  color: var(--white);
+  padding: 8px 12px;
+  font-size: 0.85rem;
+  width: 170px;
+  outline: none;
+}
+
+.search-box button {
+  background: var(--orange);
+  border: none;
+  color: var(--white);
+  padding: 0 12px;
+  cursor: pointer;
+}
+
+.cart-btn {
+  position: relative;
+  background: var(--dark);
+  color: var(--white);
+  border: 1px solid #333333;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.cart-btn:hover {
+  border-color: var(--orange);
+  color: var(--orange);
+}
+
+.cart-count {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: var(--orange);
+  color: var(--white);
+  font-size: 0.7rem;
+  font-weight: 700;
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.menu-toggle {
+  display: none;
+  background: transparent;
+  color: var(--white);
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, #111111 0%, #261408 100%);
+  color: var(--white);
+  padding: 70px 0;
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(255, 107, 0, 0.18);
+  color: var(--orange);
+  border: 1px solid var(--orange);
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  line-height: 1.18;
+  margin-bottom: 16px;
+}
+
+.hero-content p {
+  color: #d4d4d4;
+  font-size: 1.05rem;
+  margin-bottom: 26px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hero-img-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.hero-img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 2px solid rgba(255, 107, 0, 0.35);
+  transition: var(--transition);
+}
+
+.hero-img:hover {
+  transform: scale(1.04);
+  border-color: var(--orange);
+}
+
+/* Sections */
+.section {
+  padding: 70px 0;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-header h2 {
+  font-size: 2rem;
+  color: var(--black);
+}
+
+.section-header h2 span {
+  color: var(--orange);
+}
+
+.section-header p {
+  color: var(--muted);
+  margin-top: 6px;
+}
+
+/* Categories */
+.categories-section {
+  background: var(--light-bg);
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.category-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: var(--transition);
+  border: 2px solid transparent;
+  text-align: center;
+}
+
+.category-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--orange);
+}
+
+.category-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
+
+.category-card h3 {
+  padding: 14px 10px 4px;
+  font-size: 1rem;
+  color: var(--black);
+}
+
+.category-card span {
+  display: block;
+  padding-bottom: 12px;
+  font-size: 0.8rem;
+  color: var(--orange);
+  font-weight: 600;
+}
+
+/* Special Offer Banner */
+.offer-banner {
+  background: linear-gradient(90deg, var(--black) 0%, var(--orange) 100%);
+  color: var(--white);
+  padding: 45px 0;
+}
+
+.offer-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.offer-tag {
+  background: var(--white);
+  color: var(--black);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.offer-text h2 {
+  font-size: 2rem;
+  margin: 8px 0 4px;
+}
+
+/* Filter Bar */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.filter-btn {
+  padding: 8px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--white);
+  color: var(--black);
+  font-weight: 500;
+  font-size: 0.88rem;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--orange);
+  color: var(--white);
+  border-color: var(--orange);
+}
+
+/* Products Grid */
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.product-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow);
+  border-color: var(--orange);
+}
+
+.product-img-wrap {
+  position: relative;
+  height: 190px;
+  overflow: hidden;
+}
+
+.product-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: var(--transition);
+}
+
+.product-card:hover .product-img-wrap img {
+  transform: scale(1.06);
+}
+
+.product-cat-badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(17, 17, 17, 0.85);
+  color: var(--white);
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 0.72rem;
+}
+
+.product-info {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.product-info h3 {
+  font-size: 1rem;
+  color: var(--black);
+  margin-bottom: 6px;
+}
+
+.product-price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--orange);
+  margin-bottom: 14px;
+}
+
+.product-actions {
+  margin-top: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.product-actions .btn {
+  padding: 8px 10px;
+  font-size: 0.8rem;
+}
+
+/* About Section */
+.about-section {
+  background: var(--light-bg);
+}
+
+.about-container {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.sub-heading {
+  color: var(--orange);
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.about-content h2 {
+  font-size: 2rem;
+  color: var(--black);
+  margin: 6px 0 14px;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+.feature-item i {
+  color: var(--orange);
+  font-size: 1.1rem;
+}
+
+/* Contact Section */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 30px;
+  align-items: stretch;
+}
+
+.contact-info {
+  background: var(--black);
+  color: var(--white);
+  padding: 32px;
+  border-radius: var(--radius);
+}
+
+.contact-info h3 {
+  color: var(--orange);
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  color: #dddddd;
+}
+
+.contact-item {
+  display: flex;
+  gap: 14px;
+  margin-top: 18px;
+  align-items: flex-start;
+}
+
+.contact-item i {
+  color: var(--orange);
+  font-size: 1.2rem;
+  margin-top: 4px;
+}
+
+.contact-item strong {
+  color: var(--white);
+  display: block;
+}
+
+.contact-map {
+  border-radius: var(--radius);
+  overflow: hidden;
+  min-height: 360px;
+  box-shadow: var(--shadow);
+}
+
+/* Footer */
+.footer {
+  background: var(--black);
+  color: #cccccc;
+  padding-top: 55px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+  gap: 30px;
+  padding-bottom: 40px;
+}
+
+.footer-logo {
+  margin-bottom: 14px;
+}
+
+.footer h4 {
+  color: var(--white);
+  margin-bottom: 14px;
+  font-size: 1.05rem;
+}
+
+.footer ul {
+  list-style: none;
+}
+
+.footer ul li {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.footer ul li i {
+  color: var(--orange);
+  margin-right: 6px;
+}
+
+.footer ul a {
+  color: #cccccc;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer ul a:hover {
+  color: var(--orange);
+}
+
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.social-icons a {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--dark);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.social-icons a:hover {
+  background: var(--orange);
+}
+
+.footer-bottom {
+  border-top: 1px solid #2a2a2a;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 0.85rem;
+}
+
+/* Cart Drawer */
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: none;
+  z-index: 1100;
+}
+
+.cart-overlay.open {
+  display: block;
+}
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: -400px;
+  width: 100%;
+  max-width: 380px;
+  height: 100vh;
+  background: var(--white);
+  z-index: 1200;
+  display: flex;
+  flex-direction: column;
+  transition: right 0.3s ease;
+  box-shadow: -8px 0 24px rgba(0, 0, 0, 0.15);
+}
+
+.cart-drawer.open {
+  right: 0;
+}
+
+.cart-header {
+  background: var(--black);
+  color: var(--white);
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 1.7rem;
+  cursor: pointer;
+}
+
+.cart-items {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+}
+
+.cart-item img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.cart-item-details {
+  flex: 1;
+}
+
+.cart-item-details h4 {
+  font-size: 0.9rem;
+}
+
+.cart-item-details p {
+  color: var(--orange);
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.qty-btn {
+  width: 24px;
+  height: 24px;
+  border: 1px solid var(--border);
+  background: var(--light-bg);
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.remove-btn {
+  background: none;
+  border: none;
+  color: #cc0000;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.cart-footer {
+  padding: 16px 20px;
+  border-top: 1px solid var(--border);
+  background: var(--light-bg);
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  margin-bottom: 12px;
+}
+
+.empty-cart {
+  text-align: center;
+  color: var(--muted);
+  margin-top: 40px;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: none;
+  place-items: center;
+  z-index: 1300;
+  padding: 20px;
+}
+
+.modal-overlay.open {
+  display: grid;
+}
+
+.modal-content {
+  background: var(--white);
+  border-radius: var(--radius);
+  max-width: 680px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 16px;
+  color: var(--black);
+  z-index: 10;
+}
+
+.modal-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.modal-body img {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  object-fit: cover;
+}
+
+.modal-info {
+  padding: 28px;
+}
+
+.modal-info h3 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.modal-info .product-price {
+  font-size: 1.3rem;
+}
+
+.modal-info p {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-bottom: 20px;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: var(--black);
+  color: var(--white);
+  border-left: 4px solid var(--orange);
+  padding: 12px 20px;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(15px);
+  transition: var(--transition);
+  z-index: 1400;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .categories-grid,
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-container,
+  .about-container,
+  .contact-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-box {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: var(--black);
+    display: none;
+    border-top: 1px solid #2b2b2b;
+  }
+
+  .navbar.open {
+    display: block;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    padding: 16px 24px;
+    gap: 14px;
+  }
+
+  .hero-content h1 {
+    font-size: 2rem;
+  }
+
+  .modal-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 500px) {
+  .categories-grid,
+  .products-grid,
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rehan Mobile and Gift Hub | Everything You Love, All in One Place</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-gift"></i></span>
+        <div class="logo-text">
+          <span class="brand-main">Rehan</span>
+          <span class="brand-sub">Mobile &amp; Gift Hub</span>
+        </div>
+      </a>
+
+      <nav class="navbar" id="navbar">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#shop" class="nav-link">Shop</a></li>
+          <li><a href="#categories" class="nav-link">Categories</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#contact" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Search toys, gifts, chargers..." />
+          <button id="searchBtn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+
+        <button class="cart-btn" id="cartToggle" aria-label="Shopping Cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-badge">Top Quality • Best Prices in PKR</span>
+        <h1>Welcome to Rehan Mobile and Gift Hub</h1>
+        <p>Everything You Love, All in One Place! Discover trending toys, thoughtful gifts, delicious chocolates, mobile covers, chargers, and everyday essentials.</p>
+        <div class="hero-buttons">
+          <a href="#shop" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+          <a href="#categories" class="btn btn-outline">Explore Categories</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-img-grid">
+          <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=600&q=80" alt="Gift Boxes" class="hero-img" />
+          <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=600&q=80" alt="Toys" class="hero-img" />
+          <img src="https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=600&q=80" alt="Chocolates" class="hero-img" />
+          <img src="https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=600&q=80" alt="Mobile Accessories" class="hero-img" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Categories -->
+  <section id="categories" class="section categories-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Shop by <span>Categories</span></h2>
+        <p>Click any category below to view 5–6 items in that collection.</p>
+      </div>
+      <div class="categories-grid" id="categoriesGrid"></div>
+    </div>
+  </section>
+
+  <!-- Special Offers Banner -->
+  <section class="offer-banner">
+    <div class="container offer-container">
+      <div class="offer-text">
+        <span class="offer-tag">Limited Time</span>
+        <h2>Special Deals &amp; Amazing Offers!</h2>
+        <p>Get up to <strong>25% OFF</strong> on selected gift bundles, toy cars, chocolates, and fast mobile chargers.</p>
+      </div>
+      <a href="#shop" class="btn btn-primary">Shop Now</a>
+    </div>
+  </section>
+
+  <!-- Featured Products / Shop -->
+  <section id="shop" class="section products-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured <span>Products</span></h2>
+        <p id="productCountText">Showing all products at honest Pakistani Rupee (PKR) prices.</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-category="All">All</button>
+        <button class="filter-btn" data-category="Toys">Toys</button>
+        <button class="filter-btn" data-category="Gifts">Gifts</button>
+        <button class="filter-btn" data-category="Chocolates">Chocolates</button>
+        <button class="filter-btn" data-category="Mobile Covers">Mobile Covers</button>
+        <button class="filter-btn" data-category="Toy Cars">Toy Cars</button>
+        <button class="filter-btn" data-category="Mobile Chargers">Mobile Chargers</button>
+        <button class="filter-btn" data-category="USB Cables">USB Cables</button>
+        <button class="filter-btn" data-category="Mobile Accessories">Mobile Accessories</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- About Us Section -->
+  <section id="about" class="section about-section">
+    <div class="container about-container">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=800&q=80" alt="Rehan Mobile and Gift Hub" />
+      </div>
+      <div class="about-content">
+        <span class="sub-heading">About Us</span>
+        <h2>Rehan Mobile and Gift Hub</h2>
+        <p>We offer a variety of toys, gifts, chocolates, mobile accessories, and everyday mobile essentials. Our goal is to provide quality products and a great shopping experience.</p>
+        <div class="about-features">
+          <div class="feature-item"><i class="fa-solid fa-check-circle"></i><span>Quality Checked Products</span></div>
+          <div class="feature-item"><i class="fa-solid fa-tags"></i><span>Affordable PKR Pricing</span></div>
+          <div class="feature-item"><i class="fa-solid fa-gift"></i><span>Gift Wrapping Available</span></div>
+          <div class="feature-item"><i class="fa-solid fa-headset"></i><span>Friendly Customer Support</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Contact <span>Us</span></h2>
+        <p>Visit our shop or reach out directly on WhatsApp.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Rehan Mobile and Gift Hub</h3>
+          <p>Owner: <strong>Rehan Khan</strong> — Have a question about a product, bulk gift order, or mobile accessory?</p>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <p>+92 340 7676748</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <strong>Shop Address</strong>
+              <p>Mohalla Gulistan Street 1, Koza Bandai, Swat Matta Road, Kabal, 19130, Pakistan</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-clock"></i>
+            <div>
+              <strong>Opening Hours</strong>
+              <p>8:00 AM – 9:00 PM</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <i class="fa-solid fa-map-pin"></i>
+            <div>
+              <strong>GPS Coordinates</strong>
+              <p>34.816860, 72.363852</p>
+            </div>
+          </div>
+
+          <a href="https://wa.me/923407676748?text=Hello%20Rehan%20Mobile%20and%20Gift%20Hub!" target="_blank" rel="noopener" class="btn btn-whatsapp">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+
+        <div class="contact-map">
+          <iframe
+            title="Rehan Mobile and Gift Hub Location"
+            src="https://www.google.com/maps?q=34.816860,72.363852&hl=en&z=16&output=embed"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo footer-logo">
+          <span class="logo-icon"><i class="fa-solid fa-gift"></i></span>
+          <div class="logo-text">
+            <span class="brand-main">Rehan</span>
+            <span class="brand-sub">Mobile &amp; Gift Hub</span>
+          </div>
+        </a>
+        <p>Everything You Love, All in One Place! Toys, gifts, chocolates, mobile covers, chargers, and accessories.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://wa.me/923407676748" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#shop" class="footer-cat-link" data-category="Toys">Toys</a></li>
+          <li><a href="#shop" class="footer-cat-link" data-category="Gifts">Gifts</a></li>
+          <li><a href="#shop" class="footer-cat-link" data-category="Chocolates">Chocolates</a></li>
+          <li><a href="#shop" class="footer-cat-link" data-category="Mobile Covers">Mobile Covers</a></li>
+          <li><a href="#shop" class="footer-cat-link" data-category="Toy Cars">Toy Cars</a></li>
+          <li><a href="#shop" class="footer-cat-link" data-category="Mobile Chargers">Mobile Chargers</a></li>
+          <li><a href="#shop" class="footer-cat-link" data-category="USB Cables">USB Cables</a></li>
+          <li><a href="#shop" class="footer-cat-link" data-category="Mobile Accessories">Mobile Accessories</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contact Info</h4>
+        <ul>
+          <li><i class="fa-solid fa-user"></i> Rehan Khan</li>
+          <li><i class="fa-solid fa-phone"></i> +92 340 7676748</li>
+          <li><i class="fa-solid fa-clock"></i> 8:00 AM – 9:00 PM</li>
+          <li><i class="fa-solid fa-location-dot"></i> Mohalla Gulistan St 1, Koza Bandai, Swat Matta Rd, Kabal, 19130</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2027 Rehan Mobile and Gift Hub. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Shopping Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="cart-header">
+      <h3><i class="fa-solid fa-bag-shopping"></i> Your Cart</h3>
+      <button class="close-btn" id="closeCart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems" aria-live="polite">
+      <p class="empty-cart">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>Total:</span>
+        <strong id="cartTotal">PKR 0</strong>
+      </div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Order on WhatsApp</button>
+    </div>
+  </aside>
+
+  <!-- Product Details Modal -->
+  <div class="modal-overlay" id="productModal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="close-btn modal-close" id="closeModal">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">Added to cart!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+const WHATSAPP_NUMBER = "923407676748";
+
+const categories = [
+  { name: "Toys", img: "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=500&q=80" },
+  { name: "Gifts", img: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=500&q=80" },
+  { name: "Chocolates", img: "https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=500&q=80" },
+  { name: "Mobile Covers", img: "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=500&q=80" },
+  { name: "Toy Cars", img: "https://images.unsplash.com/photo-1594787318286-3d835c1d207f?auto=format&fit=crop&w=500&q=80" },
+  { name: "Mobile Chargers", img: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=500&q=80" },
+  { name: "USB Cables", img: "https://images.unsplash.com/photo-1616410011236-7a42121dd981?auto=format&fit=crop&w=500&q=80" },
+  { name: "Mobile Accessories", img: "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=500&q=80" }
+];
+
+// 5-6 items in EVERY category
+const products = [
+  // Toys (6)
+  { id: 1, name: "Soft Plush Teddy Bear", category: "Toys", price: 1850, img: "https://images.unsplash.com/photo-1559454403-b8fb88521f11?auto=format&fit=crop&w=600&q=80", desc: "Super soft cuddly teddy bear, perfect for kids and birthday gifting." },
+  { id: 2, name: "Building Blocks Set (120 pcs)", category: "Toys", price: 1600, img: "https://images.unsplash.com/photo-1587654780291-39c9404d746b?auto=format&fit=crop&w=600&q=80", desc: "Creative interlocking blocks to boost kids' imagination." },
+  { id: 3, name: "Musical Activity Toy", category: "Toys", price: 1450, img: "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=600&q=80", desc: "Colorful lights and gentle melodies for toddlers." },
+  { id: 4, name: "Cute Bunny Plushie", category: "Toys", price: 1250, img: "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=600&q=80", desc: "Lightweight velvet bunny doll for everyday play." },
+  { id: 5, name: "Kids Puzzle Cube Pack", category: "Toys", price: 950, img: "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=600&q=80", desc: "Smooth-turning speed cubes for brain exercise." },
+  { id: 6, name: "Mini Bowling Play Set", category: "Toys", price: 1750, img: "https://images.unsplash.com/photo-1545558014-8692077e9b5c?auto=format&fit=crop&w=600&q=80", desc: "Indoor bowling pins and ball set for family fun." },
+
+  // Gifts (6)
+  { id: 7, name: "Luxury Birthday Gift Box", category: "Gifts", price: 2500, img: "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=600&q=80", desc: "Premium wrapped gift box with satin ribbon and card." },
+  { id: 8, name: "Couple Mug & Card Hamper", category: "Gifts", price: 2200, img: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=600&q=80", desc: "Thoughtful anniversary or friendship gift set." },
+  { id: 9, name: "LED Photo Frame Lamp", category: "Gifts", price: 1950, img: "https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=600&q=80", desc: "Warm glowing desk lamp frame for special memories." },
+  { id: 10, name: "Scented Candle Gift Set", category: "Gifts", price: 1800, img: "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=600&q=80", desc: "Relaxing vanilla and rose aroma candles in gift box." },
+  { id: 11, name: "Leather Diary & Pen Combo", category: "Gifts", price: 1550, img: "https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=600&q=80", desc: "Classic notebook with metallic pen for students and professionals." },
+  { id: 12, name: "Rose Bouquet Gift Pack", category: "Gifts", price: 1400, img: "https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=600&q=80", desc: "Everlasting decorative roses for proposals and birthdays." },
+
+  // Chocolates (6)
+  { id: 13, name: "Assorted Chocolate Gift Pack", category: "Chocolates", price: 1450, img: "https://images.unsplash.com/photo-1548907040-4baa42d10919?auto=format&fit=crop&w=600&q=80", desc: "Rich, creamy assorted chocolates ideal for celebrations." },
+  { id: 14, name: "Dark Truffle Box (24 pcs)", category: "Chocolates", price: 2100, img: "https://images.unsplash.com/photo-1549007994-cb92caebd54b?auto=format&fit=crop&w=600&q=80", desc: "Velvety cocoa truffles with hazelnut filling." },
+  { id: 15, name: "Hazelnut Praline Tin", category: "Chocolates", price: 1900, img: "https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=600&q=80", desc: "Crispy roasted nuts coated in smooth milk chocolate." },
+  { id: 16, name: "Milk Chocolate Bar Bundle", category: "Chocolates", price: 950, img: "https://images.unsplash.com/photo-1606312619070-d48b4c652a52?auto=format&fit=crop&w=600&q=80", desc: "Pack of 5 classic milk chocolate bars." },
+  { id: 17, name: "Caramel Filled Chocolates", category: "Chocolates", price: 1250, img: "https://images.unsplash.com/photo-1575377427642-087cf684f29d?auto=format&fit=crop&w=600&q=80", desc: "Soft golden caramel centers wrapped in chocolate." },
+  { id: 18, name: "Festive Chocolate Bouquet", category: "Chocolates", price: 2650, img: "https://images.unsplash.com/photo-1481391319762-47dff72954d9?auto=format&fit=crop&w=600&q=80", desc: "Hand-arranged chocolate bouquet ready for gifting." },
+
+  // Mobile Covers (5)
+  { id: 19, name: "Shockproof Matte Mobile Cover", category: "Mobile Covers", price: 750, img: "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=600&q=80", desc: "Slim, durable protective phone case with raised camera bezel." },
+  { id: 20, name: "MagSafe Clear Armor Case", category: "Mobile Covers", price: 1350, img: "https://images.unsplash.com/photo-1541877944-ac82a091518a?auto=format&fit=crop&w=600&q=80", desc: "Crystal clear back with magnetic ring support." },
+  { id: 21, name: "Silicone Soft-Touch Cover", category: "Mobile Covers", price: 650, img: "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=600&q=80", desc: "Microfiber-lined silicone case in vibrant colors." },
+  { id: 22, name: "Carbon Fiber Rugged Case", category: "Mobile Covers", price: 1150, img: "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=600&q=80", desc: "Heavy-duty drop protection for daily rough use." },
+  { id: 23, name: "Flip Wallet Leather Cover", category: "Mobile Covers", price: 1450, img: "https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?auto=format&fit=crop&w=600&q=80", desc: "Card slots and kickstand built into a sleek cover." },
+
+  // Toy Cars (5)
+  { id: 24, name: "Remote Control Racing Car", category: "Toy Cars", price: 3200, img: "https://images.unsplash.com/photo-1594787318286-3d835c1d207f?auto=format&fit=crop&w=600&q=80", desc: "High-speed RC sports car with rechargeable battery." },
+  { id: 25, name: "Die-Cast Metal Sports Car", category: "Toy Cars", price: 1100, img: "https://images.unsplash.com/photo-1581235720704-06d3acfcb36f?auto=format&fit=crop&w=600&q=80", desc: "1:32 scale alloy model with pull-back action." },
+  { id: 26, name: "4x4 Off-Road Monster Truck", category: "Toy Cars", price: 3850, img: "https://images.unsplash.com/photo-1532330393533-443990a51d10?auto=format&fit=crop&w=600&q=80", desc: "Big grip tires for sand, tiles, and outdoor tracks." },
+  { id: 27, name: "Stunt 360° Flip RC Car", category: "Toy Cars", price: 2950, img: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80", desc: "Double-sided rotation car with LED lights." },
+  { id: 28, name: "Mini Police Cruiser Set", category: "Toy Cars", price: 1350, img: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=600&q=80", desc: "Siren sound and flashing lights for kids." },
+
+  // Mobile Chargers (5)
+  { id: 29, name: "65W Fast Wall Charger", category: "Mobile Chargers", price: 2200, img: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=600&q=80", desc: "Rapid charging adapter with over-voltage protection." },
+  { id: 30, name: "33W PD Turbo Adapter", category: "Mobile Chargers", price: 1550, img: "https://images.unsplash.com/photo-1615526675159-e248c3021d3f?auto=format&fit=crop&w=600&q=80", desc: "Compact fast charger for Android and iPhone." },
+  { id: 31, name: "Dual-Port USB Car Charger", category: "Mobile Chargers", price: 1100, img: "https://images.unsplash.com/photo-1591290619762-c588f7e8e2ad?auto=format&fit=crop&w=600&q=80", desc: "Charge two phones simultaneously on road trips." },
+  { id: 32, name: "15W Wireless Charging Pad", category: "Mobile Chargers", price: 1950, img: "https://images.unsplash.com/photo-1622445275463-afa2ab738c34?auto=format&fit=crop&w=600&q=80", desc: "Qi-compatible desk pad with LED status ring." },
+  { id: 33, name: "20,000mAh Fast Power Bank", category: "Mobile Chargers", price: 4600, img: "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5?auto=format&fit=crop&w=600&q=80", desc: "High-capacity backup battery for travel and load-shedding." },
+
+  // USB Cables (5)
+  { id: 34, name: "Braided Type-C Fast Cable", category: "USB Cables", price: 650, img: "https://images.unsplash.com/photo-1616410011236-7a42121dd981?auto=format&fit=crop&w=600&q=80", desc: "Tangle-free 1.5m nylon braided cable." },
+  { id: 35, name: "Lightning Fast Charge Cable", category: "USB Cables", price: 850, img: "https://images.unsplash.com/photo-1585771724684-38269d6639fd?auto=format&fit=crop&w=600&q=80", desc: "Reinforced connectors for steady charging and sync." },
+  { id: 36, name: "3-in-1 Multi Charging Cable", category: "USB Cables", price: 950, img: "https://images.unsplash.com/photo-1558888401-3cc1de77652d?auto=format&fit=crop&w=600&q=80", desc: "Type-C, Micro-USB, and Lightning tips in one cord." },
+  { id: 37, name: "100W Type-C to Type-C Cable", category: "USB Cables", price: 1150, img: "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&w=600&q=80", desc: "High-wattage cable for phones and tablets." },
+  { id: 38, name: "2m Heavy Duty Micro-USB Cable", category: "USB Cables", price: 550, img: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80", desc: "Extra-long cable for bedside or office reach." },
+
+  // Mobile Accessories (6)
+  { id: 39, name: "Wireless Bluetooth Earbuds", category: "Mobile Accessories", price: 3800, img: "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=600&q=80", desc: "Clear stereo sound with charging case." },
+  { id: 40, name: "9H Tempered Glass Protector", category: "Mobile Accessories", price: 450, img: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=600&q=80", desc: "Scratch-resistant edge-to-edge screen guard." },
+  { id: 41, name: "Adjustable Desktop Phone Stand", category: "Mobile Accessories", price: 900, img: "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=600&q=80", desc: "Foldable aluminum stand for video calls and reels." },
+  { id: 42, name: "Magnetic Air-Vent Car Mount", category: "Mobile Accessories", price: 1050, img: "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?auto=format&fit=crop&w=600&q=80", desc: "One-hand lock holder for navigation." },
+  { id: 43, name: "Neckband Sports Headphones", category: "Mobile Accessories", price: 2400, img: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80", desc: "Sweat-resistant audio with long battery life." },
+  { id: 44, name: "Camera Lens Ring Protectors", category: "Mobile Accessories", price: 600, img: "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb?auto=format&fit=crop&w=600&q=80", desc: "Anti-glare metallic rings for rear cameras." }
+];
+
+let cart = [];
+
+const categoriesGrid = document.getElementById("categoriesGrid");
+const productsGrid = document.getElementById("productsGrid");
+const productCountText = document.getElementById("productCountText");
+const filterBar = document.getElementById("filterBar");
+const searchInput = document.getElementById("searchInput");
+const searchBtn = document.getElementById("searchBtn");
+const cartCount = document.getElementById("cartCount");
+const cartItemsEl = document.getElementById("cartItems");
+const cartTotalEl = document.getElementById("cartTotal");
+const cartDrawer = document.getElementById("cartDrawer");
+const cartOverlay = document.getElementById("cartOverlay");
+const productModal = document.getElementById("productModal");
+const modalBody = document.getElementById("modalBody");
+const toast = document.getElementById("toast");
+
+function renderCategories() {
+  if (!categoriesGrid) return;
+  categoriesGrid.innerHTML = categories
+    .map((cat) => {
+      const count = products.filter((p) => p.category === cat.name).length;
+      return `
+        <div class="category-card" onclick="filterProducts('${cat.name}', true)">
+          <img src="${cat.img}" alt="${cat.name}" />
+          <h3>${cat.name}</h3>
+          <span>${count} items</span>
+        </div>
+      `;
+    })
+    .join("");
+}
+
+function renderProducts(list, label = "all products") {
+  if (!productsGrid) return;
+  if (productCountText) {
+    productCountText.textContent = `Showing ${list.length} items in ${label} (PKR).`;
+  }
+
+  if (!list || list.length === 0) {
+    productsGrid.innerHTML = `<p style="grid-column: 1/-1; text-align:center; color:#666;">No products found.</p>`;
+    return;
+  }
+
+  productsGrid.innerHTML = list
+    .map(
+      (p) => `
+      <div class="product-card">
+        <div class="product-img-wrap">
+          <img src="${p.img}" alt="${p.name}" />
+          <span class="product-cat-badge">${p.category}</span>
+        </div>
+        <div class="product-info">
+          <h3>${p.name}</h3>
+          <div class="product-price">PKR ${p.price.toLocaleString()}</div>
+          <div class="product-actions">
+            <button class="btn btn-dark" onclick="viewDetails(${p.id})">View Details</button>
+            <button class="btn btn-primary" onclick="addToCart(${p.id})">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    `
+    )
+    .join("");
+}
+
+function filterProducts(category, shouldScroll = false) {
+  document.querySelectorAll(".filter-btn").forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.category === category);
+  });
+
+  const filtered =
+    category === "All"
+      ? products
+      : products.filter((p) => p.category === category);
+
+  renderProducts(filtered, category === "All" ? "all products" : category);
+  if (shouldScroll) {
+    document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" });
+  }
+}
+
+filterBar?.addEventListener("click", (e) => {
+  if (e.target.classList.contains("filter-btn")) {
+    filterProducts(e.target.dataset.category, false);
+  }
+});
+
+document.querySelectorAll(".footer-cat-link").forEach((link) => {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    filterProducts(link.dataset.category, true);
+  });
+});
+
+function runSearch() {
+  const query = (searchInput?.value || "").toLowerCase().trim();
+  const filtered = products.filter(
+    (p) =>
+      p.name.toLowerCase().includes(query) ||
+      p.category.toLowerCase().includes(query)
+  );
+  renderProducts(filtered, query ? `search "${query}"` : "all products");
+}
+
+searchInput?.addEventListener("input", runSearch);
+searchBtn?.addEventListener("click", () => {
+  runSearch();
+  document.getElementById("shop")?.scrollIntoView({ behavior: "smooth" });
+});
+
+function viewDetails(id) {
+  const p = products.find((item) => item.id === id);
+  if (!p) return;
+
+  modalBody.innerHTML = `
+    <img src="${p.img}" alt="${p.name}" />
+    <div class="modal-info">
+      <span class="sub-heading">${p.category}</span>
+      <h3>${p.name}</h3>
+      <div class="product-price">PKR ${p.price.toLocaleString()}</div>
+      <p>${p.desc}</p>
+      <button class="btn btn-primary btn-block" onclick="addToCart(${p.id}); closeModal();">
+        <i class="fa-solid fa-cart-plus"></i> Add to Cart
+      </button>
+    </div>
+  `;
+  productModal.classList.add("open");
+}
+
+function closeModal() {
+  productModal.classList.remove("open");
+}
+
+document.getElementById("closeModal")?.addEventListener("click", closeModal);
+productModal?.addEventListener("click", (e) => {
+  if (e.target === productModal) closeModal();
+});
+
+function addToCart(id) {
+  const product = products.find((p) => p.id === id);
+  if (!product) return;
+
+  const existing = cart.find((item) => item.id === id);
+  if (existing) existing.qty += 1;
+  else cart.push({ ...product, qty: 1 });
+
+  updateCart();
+  showToast(`${product.name} added to cart!`);
+}
+
+function changeQty(id, delta) {
+  const item = cart.find((i) => i.id === id);
+  if (!item) return;
+
+  item.qty += delta;
+  if (item.qty <= 0) cart = cart.filter((i) => i.id !== id);
+  updateCart();
+}
+
+function removeItem(id) {
+  cart = cart.filter((i) => i.id !== id);
+  updateCart();
+}
+
+function updateCart() {
+  const totalQty = cart.reduce((sum, item) => sum + item.qty, 0);
+  const totalPrice = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+
+  cartCount.textContent = totalQty;
+  cartTotalEl.textContent = `PKR ${totalPrice.toLocaleString()}`;
+
+  if (cart.length === 0) {
+    cartItemsEl.innerHTML = `<p class="empty-cart">Your cart is empty.</p>`;
+    return;
+  }
+
+  cartItemsEl.innerHTML = cart
+    .map(
+      (item) => `
+      <div class="cart-item">
+        <img src="${item.img}" alt="${item.name}" />
+        <div class="cart-item-details">
+          <h4>${item.name}</h4>
+          <p>PKR ${(item.price * item.qty).toLocaleString()}</p>
+          <div class="qty-controls">
+            <button class="qty-btn" onclick="changeQty(${item.id}, -1)">-</button>
+            <span>${item.qty}</span>
+            <button class="qty-btn" onclick="changeQty(${item.id}, 1)">+</button>
+          </div>
+        </div>
+        <button class="remove-btn" onclick="removeItem(${item.id})" aria-label="Remove">
+          <i class="fa-solid fa-trash"></i>
+        </button>
+      </div>
+    `
+    )
+    .join("");
+}
+
+function openCart() {
+  cartDrawer.classList.add("open");
+  cartOverlay.classList.add("open");
+}
+
+function closeCart() {
+  cartDrawer.classList.remove("open");
+  cartOverlay.classList.remove("open");
+}
+
+document.getElementById("cartToggle")?.addEventListener("click", openCart);
+document.getElementById("closeCart")?.addEventListener("click", closeCart);
+cartOverlay?.addEventListener("click", closeCart);
+
+document.getElementById("checkoutBtn")?.addEventListener("click", () => {
+  if (cart.length === 0) {
+    showToast("Your cart is empty!");
+    return;
+  }
+
+  const lines = cart.map(
+    (item) => `- ${item.name} x${item.qty} (PKR ${(item.price * item.qty).toLocaleString()})`
+  );
+  const total = cart.reduce((sum, item) => sum + item.price * item.qty, 0);
+  const message = `Hello Rehan Mobile and Gift Hub! I would like to order:\n\n${lines.join(
+    "\n"
+  )}\n\nTotal: PKR ${total.toLocaleString()}`;
+
+  window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`, "_blank");
+});
+
+document.getElementById("menuToggle")?.addEventListener("click", () => {
+  document.getElementById("navbar")?.classList.toggle("open");
+});
+
+document.querySelectorAll(".nav-link").forEach((link) => {
+  link.addEventListener("click", () => {
+    document.getElementById("navbar")?.classList.remove("open");
+  });
+});
+
+function showToast(msg) {
+  toast.textContent = msg;
+  toast.classList.add("show");
+  setTimeout(() => toast.classList.remove("show"), 2200);
+}
+
+renderCategories();
+renderProducts(products);
